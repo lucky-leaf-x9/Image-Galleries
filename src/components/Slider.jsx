@@ -21,13 +21,13 @@ const SLIDES = [
       'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempore fuga voluptatum, iure corporis inventore praesentium nisi. Id laboriosam ipsam enim.',
   },
   {
-    image: 'https://images7.alphacoders.com/878/878663.jpg',
+    image: 'https://i.redd.it/tc0aqpv92pn21.jpg',
     title: '"Last Trace Of Us"',
     description:
       'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempore fuga voluptatum, iure corporis inventore praesentium nisi. Id laboriosam ipsam enim.',
   },
   {
-    image: 'https://theawesomer.com/photos/2017/07/simon_stalenhag_the_electric_state_6.jpg',
+    image: 'https://wharferj.files.wordpress.com/2015/11/bio_north.jpg',
     title: '"Urban Decay"',
     description:
       'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempore fuga voluptatum, iure corporis inventore praesentium nisi. Id laboriosam ipsam enim.',
