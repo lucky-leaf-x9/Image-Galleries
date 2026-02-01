@@ -19,3 +19,4 @@ npm install
 - `src/main.jsx` — React entry point
 - `src/App.jsx` — root component
 - `public/` — static assets
+"# Image-Galleries" 
