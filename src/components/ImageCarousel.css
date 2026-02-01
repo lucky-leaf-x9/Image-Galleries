@@ -1,0 +1,25 @@
+/* Carousel component */
+.watermark-wrap {
+  overflow: hidden;
+}
+
+.watermark-text {
+  display: inline-block;
+  font-size: 35vw;
+  font-family: var(--ff-primary, 'Clash Display', 'Open Sans', 'Fira Sans',
+    'Source Sans Pro', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif);
+  font-weight: var(--fw-black, 900);
+  line-height: 1;
+  text-transform: uppercase;
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.carousel-wrap {
+  /* trigger for ScrollTrigger */
+}
+
+.carousel-canvas {
+  width: 100%;
+  height: 100%;
+}
