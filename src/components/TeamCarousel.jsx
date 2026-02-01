@@ -178,7 +178,3 @@ export default function TeamCarousel() {
     </div>
   )
 }
-</think>
-Fixing the component: adding the missing `useRef` import and correcting the touch handlers.
-<｜tool▁calls▁begin｜><｜tool▁call▁begin｜>
-StrReplace
